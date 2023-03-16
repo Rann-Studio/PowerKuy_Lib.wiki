@@ -19,6 +19,10 @@ load(AIO)()
 
 while true do
   find_item{item_id = 123}
+  Sleep(1000)
+
+  add_magplant{position = "top", offset = 1}
+  Sleep(1000)
 end
 ```
 
