@@ -134,7 +134,7 @@ This function is used to display adventure notification and you can edit the ico
 --icon: Icon to show in notification [optional] (default: interface/large/adventure.rttex)
 --message: Message to show in notification [required]
 --sound: Sound to play when a notification is shown [optional] (default: audio/gong.wav)
---for Windows device, path and sound can be found at: %LOCALAPPDATA%/Growtopia
+--for Windows device, icon and sound path can be found at: %LOCALAPPDATA%/Growtopia (I don't know where files are stored in android 😂 )
 
 --@example:
 show_notification{
