@@ -81,6 +81,9 @@ find_item{
 # recycle_all_item
 This function is used to recycle all items in backpack
 
+> **Warning**
+> Please don't forget to drop all important items
+
 ```lua
 --@function: recycle_all_item
 --@param: no param needed
