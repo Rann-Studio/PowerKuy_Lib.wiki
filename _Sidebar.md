@@ -7,3 +7,6 @@
 * [find_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#find_item)
 * [recycle_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#recycle_item)
 * [recycle_all_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#recycle_all_item)
+* [drop_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#drop_item)
+* [drop_all_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#drop_all_item)
+* [show_notification](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#show_notification)
