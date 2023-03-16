@@ -10,7 +10,7 @@ This function is used to press the add item button on magplant
 
 --@note:
 --position: top, bottom, left, right [required]
---offset: int [optional]
+--offset: int [optional] (default 0)
 
 --@example:
 add_magplant{
