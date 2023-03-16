@@ -67,7 +67,8 @@ This function is used to recycle items in backpack
 --@return: no return
 
 --@note:
---item_id: id of the item you want to find [required]
+--item_id: id of the item you want to recycle [required]
+--amount: amount of the item you want to recycle [required]
 
 --@example:
 find_item{
@@ -81,7 +82,7 @@ find_item{
 This function is used to recycle all items in backpack
 
 ```lua
---@function: recycle_item
+--@function: recycle_all_item
 --@param: no param needed
 --@return: no return
 
@@ -89,6 +90,37 @@ This function is used to recycle all items in backpack
 recycle_all_item()
 ```
 
+# drop_item
+This function is used to drop items in backpack
+
+```lua
+--@function: drop_item
+--@param: {item_id: int, amount: int}
+--@return: no return
+
+--@note:
+--item_id: id of the item you want to drop [required]
+--amount: amount of the item you want to drop[required]
+
+--@example:
+find_item{
+  item_id = 123,
+  amount = 200
+}
+```
+
+
+# drop_all_item
+This function is used to drop all items in backpack
+
+```lua
+--@function: drop_all_item
+--@param: no param needed
+--@return: no return
+
+--@example:
+drop_all_item()
+```
 
 # show_notification
 This function is used to display adventure notification and you can edit the icon and sound
