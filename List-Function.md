@@ -88,3 +88,23 @@ This function is used to recycle all items in backpack
 --@example:
 recycle_all_item()
 ```
+
+
+# show_notification
+This function is used to display adventure notification and you can edit the icon and sound
+
+```lua
+--@function: show_notification
+--@param: {icon: path, message: str, sound: path}
+--@return: no return
+
+--@note:
+--for Windows device, path and sound can be found at: %LOCALAPPDATA%/Growtopia
+
+--@example:
+show_notification{
+  icon = "interface/large/adventure.rttex",
+  message = "Hello Growtopians"
+  sound = "audio/achievement.wav"
+}
+```
