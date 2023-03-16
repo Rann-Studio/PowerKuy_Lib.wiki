@@ -61,6 +61,8 @@ find_item{
 # recycle_item
 This function is used to recycle items in backpack
 
+> :warning: **Warning**: Please don't abuse this function
+
 ```lua
 --@function: recycle_item
 --@param: {item_id: int, amount: int}
@@ -81,8 +83,7 @@ find_item{
 # recycle_all_item
 This function is used to recycle all items in backpack
 
-> **Warning**
-> Please don't forget to drop all important items
+> :warning: **Warning**: Please don't forget to drop all important items and don't abuse this function
 
 ```lua
 --@function: recycle_all_item
@@ -135,9 +136,8 @@ This function is used to display adventure notification and you can edit the ico
 
 --@note:
 --icon: Icon to show in notification [optional] (default: interface/large/adventure.rttex)
---message: Message to show in notification [optional] (default: Hello Growtopians)
+--message: Message to show in notification [required]
 --sound: Sound to play when a notification is shown [optional] (default: audio/gong.wav)
---for Windows device, icon and sound path can be found at: %LOCALAPPDATA%/Growtopia (I don't know where files are stored in android 😂 )
 
 --@example:
 show_notification{
@@ -146,3 +146,5 @@ show_notification{
   sound = "audio/achievement.wav"
 }
 ```
+
+> :information_source: **Info**: For windows device, icon and sound path can be found at: %LOCALAPPDATA%/Growtopia (I don't know where files are stored in android 😂 )
