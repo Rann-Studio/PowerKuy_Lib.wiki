@@ -38,3 +38,53 @@ retrieve_magplant{
   offset = 1
 }
 ```
+
+
+# find_item
+This function is used to find for items and get them
+
+```lua
+--@function: find_item
+--@param: {item_id: int}
+--@return: no return
+
+--@note:
+--item_id: id of the item you want to find [required]
+
+--@example:
+find_item{
+  item_id = 123
+}
+```
+
+
+# recycle_item
+This function is used to recycle items in backpack
+
+```lua
+--@function: recycle_item
+--@param: {item_id: int, amount: int}
+--@return: no return
+
+--@note:
+--item_id: id of the item you want to find [required]
+
+--@example:
+find_item{
+  item_id = 123,
+  amount = 200
+}
+```
+
+
+# recycle_all_item
+This function is used to recycle all items in backpack
+
+```lua
+--@function: recycle_item
+--@param: no param needed
+--@return: no return
+
+--@example:
+recycle_all_item()
+```
