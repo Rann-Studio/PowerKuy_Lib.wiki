@@ -11,3 +11,6 @@
 * [drop_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#drop_item)
 * [drop_all_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#drop_all_item)
 * [show_notification](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#show_notification)
+
+**Script Example**
+* Auto find Game Grave + Add To Magplant
