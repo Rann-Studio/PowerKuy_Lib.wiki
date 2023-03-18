@@ -18,8 +18,7 @@ add_magplant{
   offset = 1
 }
 ```
-
-![Offset|50x50](https://user-images.githubusercontent.com/63898883/226084857-a374c455-7820-4f66-87ca-d8deea4fbe11.png)
+<img src="https://user-images.githubusercontent.com/63898883/226084857-a374c455-7820-4f66-87ca-d8deea4fbe11.png" width="100" height="100">
 
 
 # retrieve_magplant
@@ -40,6 +39,7 @@ retrieve_magplant{
   offset = 1
 }
 ```
+<img src="https://user-images.githubusercontent.com/63898883/226084857-a374c455-7820-4f66-87ca-d8deea4fbe11.png" width="100" height="100">
 
 
 # find_item
