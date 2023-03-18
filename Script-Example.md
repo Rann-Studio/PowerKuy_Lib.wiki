@@ -1,4 +1,4 @@
-# Auto Find Game Grave + Add In Magplant ( Loop )
+# Find Game Grave + Add In Magplant ( Loop )
 ```lua
 while true do
   find_item{ item_id = 1556 }
