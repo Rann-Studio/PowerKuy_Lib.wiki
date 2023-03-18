@@ -75,7 +75,7 @@ This function is used to recycle items in backpack
 --amount: amount of the item you want to recycle [required]
 
 --@example:
-find_item{
+recycle_item{
   item_id = 123,
   amount = 200
 }
