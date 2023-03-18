@@ -19,6 +19,8 @@ add_magplant{
 }
 ```
 
+![image](https://user-images.githubusercontent.com/63898883/226084857-a374c455-7820-4f66-87ca-d8deea4fbe11.png)
+
 
 # retrieve_magplant
 This function is used to press the retrieve button on magplant
