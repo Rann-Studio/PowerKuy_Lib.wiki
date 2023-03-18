@@ -19,7 +19,7 @@ add_magplant{
 }
 ```
 
-![Offset|300x300](https://user-images.githubusercontent.com/63898883/226084857-a374c455-7820-4f66-87ca-d8deea4fbe11.png)
+![Offset|50x50](https://user-images.githubusercontent.com/63898883/226084857-a374c455-7820-4f66-87ca-d8deea4fbe11.png)
 
 
 # retrieve_magplant
