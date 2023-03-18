@@ -13,4 +13,4 @@
 * [show_notification](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#show_notification)
 
 **Script Example**
-* [Auto find Game Grave + Add To Magplant](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#auto-find-game-grave--add-in-magplant--loop-)
+* [Auto Find Game Grave + Add To Magplant](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#auto-find-game-grave--add-in-magplant--loop-)
