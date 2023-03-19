@@ -163,7 +163,7 @@ This function is used grind item use grinder
 --@example:
 grind_food{
   position = "top",
-  offset = 1
+  offset = 1,
   item_id = 880,
   amount = 5
 }
