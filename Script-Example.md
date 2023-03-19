@@ -26,6 +26,21 @@ while true do
 end
 ```
 
+# Retrieve Magplant + Drop ( Loop )
+```lua
+local AIO = io.input("/storage/emulated/0/Download/PowerKuy_Lib-1.0.0/All In One.lua"):read("*a")
+load(AIO)()
+
+while true do
+  retrieve_magplant{position = "top"}
+  Sleep(1000)
+
+  drop_item{item_id = 1656, amount = 250 }
+  Sleep(5000)
+end
+```
+
+
 # Clear World Island
 ```lua
 local AIO = io.input("/storage/emulated/0/Download/PowerKuy_Lib-1.0.0/All In One.lua"):read("*a")
