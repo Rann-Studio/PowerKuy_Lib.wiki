@@ -166,12 +166,15 @@ This function is used to grind item using grinder
 
 --@example:
 grind_food{
-  position = "top",
+  position = "left",
   offset = 1,
   item_id = 880,
   amount = 5
 }
 ```
+
+<img src="https://user-images.githubusercontent.com/63898883/226188460-e3093934-8663-4e40-9d66-a8e506620520.png" width="363" height="297">
+
 
 # show_notification
 This function is used to display adventure notification and you can edit the icon and sound
