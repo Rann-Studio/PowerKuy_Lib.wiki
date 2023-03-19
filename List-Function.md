@@ -152,6 +152,23 @@ This function is used to drop all items in backpack
 drop_all_item()
 ```
 
+# grind_food
+This function is used grind item use grinder
+
+```lua
+--@function: grind_food
+--@param: {position: string, offset: int, item_id: int, amount: int}
+--@return: no return
+
+--@example:
+grind_food{
+  position = "top",
+  offset = 1
+  item_id = 880,
+  amount = 5
+}
+```
+
 # show_notification
 This function is used to display adventure notification and you can edit the icon and sound
 
