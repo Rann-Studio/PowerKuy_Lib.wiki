@@ -63,7 +63,7 @@ while true do
   find_item{item_id = 880}
   Sleep(300)
 
-  grind_food{position = "top", offset = 1, item_id = 880, amount = 5}
+  grind_food{position = "left", item_id = 880, amount = 5}
   Sleep(1000)
 end
 ```
