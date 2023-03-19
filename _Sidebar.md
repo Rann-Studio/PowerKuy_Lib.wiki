@@ -12,6 +12,7 @@
 * [recycle_all_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#recycle_all_item)
 * [drop_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#drop_item)
 * [drop_all_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#drop_all_item)
+* [grind_food](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#grind_food)
 * [show_notification](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#show_notification)
 
 **Script Example**
@@ -19,3 +20,4 @@
 * [Retrieve Magplant + Recycle](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#retrieve-magplant--recycle--loop-)
 * [Retrieve Magplant + Drop](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#retrieve-magplant--drop--loop-)
 * [Clear World Island](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#clear-world-island)
+* [Find Food + Grind](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#find-food--grind-loop)
