@@ -17,4 +17,5 @@
 **Script Example**
 * [Find Game Grave + Add To Magplant](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#auto-find-game-grave--add-in-magplant--loop-)
 * [Retrieve Magplant + Recycle](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#retrieve-magplant--recycle--loop-)
+* [Retrieve Magplant + Drop](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#retrieve-magplant--drop--loop-)
 * [Clear World Island](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/Script-Example#clear-world-island)
