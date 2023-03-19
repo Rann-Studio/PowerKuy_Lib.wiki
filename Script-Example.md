@@ -1,5 +1,8 @@
 # Find Game Grave + Add In Magplant ( Loop )
 ```lua
+local AIO = io.input("/storage/emulated/0/Download/PowerKuy_Lib-1.0.0/All In One.lua"):read("*a")
+load(AIO)()
+
 while true do
   find_item{ item_id = 1656 }
   Sleep(1000)
@@ -11,6 +14,9 @@ end
 
 # Retrieve Magplant + Recycle ( Loop )
 ```lua
+local AIO = io.input("/storage/emulated/0/Download/PowerKuy_Lib-1.0.0/All In One.lua"):read("*a")
+load(AIO)()
+
 while true do
   retrieve_magplant{position = "top"}
   Sleep(1000)
@@ -18,4 +24,13 @@ while true do
   recycle_item{item_id = 1656, amount = 250 }
   Sleep(1000)
 end
+```
+
+# Clear World Island
+```lua
+local AIO = io.input("/storage/emulated/0/Download/PowerKuy_Lib-1.0.0/All In One.lua"):read("*a")
+load(AIO)()
+
+EditToggle("ModFly", true)
+clear_island()
 ```
