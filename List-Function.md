@@ -153,7 +153,7 @@ drop_all_item()
 ```
 
 # grind_food
-This function is used grind item use grinder
+This function is used to grind item using grinder
 
 ```lua
 --@function: grind_food
