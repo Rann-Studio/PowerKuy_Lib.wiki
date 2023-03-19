@@ -41,6 +41,19 @@ retrieve_magplant{
 ```
 <img src="https://user-images.githubusercontent.com/63898883/226084857-a374c455-7820-4f66-87ca-d8deea4fbe11.png" width="363" height="297">
 
+# break_item
+This function is used to break item (block or background)
+
+```lua
+--@function: break_item
+--@param: {x: int, y: int}
+--@return: no return
+
+break_item{
+x = 23
+y = 24
+}
+```
 
 # clear_island
 This function is used to clear world island automatically
