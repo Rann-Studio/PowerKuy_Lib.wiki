@@ -47,7 +47,7 @@ This function is used to clear world island automatically
 
 ```lua
 --@function: clear_island
---@param: no param
+--@param: no param needed
 --@return: no return
 
 clear_island()
