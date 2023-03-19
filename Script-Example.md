@@ -34,3 +34,6 @@ load(AIO)()
 EditToggle("ModFly", true)
 clear_island()
 ```
+> :information_source: **Info**:
+> Break all blocks and background from the top left to the top right.
+> This script will clear the world from the top.
