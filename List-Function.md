@@ -133,7 +133,7 @@ This function is used to drop items in backpack
 --amount: amount of the item you want to drop[required]
 
 --@example:
-find_item{
+drop_item{
   item_id = 123,
   amount = 200
 }
