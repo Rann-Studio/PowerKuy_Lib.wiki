@@ -160,6 +160,10 @@ This function is used grind item use grinder
 --@param: {position: string, offset: int, item_id: int, amount: int}
 --@return: no return
 
+--@note:
+--position: top, bottom, left, right [required]
+--offset: int [optional] (default 0)
+
 --@example:
 grind_food{
   position = "top",
