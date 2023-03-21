@@ -6,6 +6,7 @@
 * [add_magplant](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#add_magplant)
 * [retrieve_magplant](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#retrieve_magplant)
 * [break_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#break_item)
+* [place_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#place_item)
 * [clear_island](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#clear_island)
 * [find_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#find_item)
 * [recycle_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#recycle_item)
