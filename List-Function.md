@@ -192,7 +192,7 @@ grind_food{
 
 
 # auto_suck_bgems
-This function is used to auto suck black gems
+This function is used to auto suck black gems based on the set time
 
 ```lua
 --@function: auto_suck_bgems
