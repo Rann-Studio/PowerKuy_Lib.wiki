@@ -50,8 +50,23 @@ This function is used to break item (block or background)
 --@return: no return
 
 break_item{
-x = 23
-y = 24
+  x = 23,
+  y = 24
+}
+```
+
+# place_item
+This function is used to place item (block or background)
+
+```lua
+--@function: place_item
+--@param: {x: int, y: int, item_id: int}
+--@return: no return
+
+place_item{
+  x = 23,
+  y = 24,
+  item_id = 123
 }
 ```
 
