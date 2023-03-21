@@ -14,6 +14,7 @@
 * [drop_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#drop_item)
 * [drop_all_item](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#drop_all_item)
 * [grind_food](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#grind_food)
+* [auto_suck_bgems](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#auto_suck_bgems)
 * [show_notification](https://github.com/Rann-Studio/PowerKuy_Lib/wiki/List-Function#show_notification)
 
 **Script Example**
