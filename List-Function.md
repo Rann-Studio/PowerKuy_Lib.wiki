@@ -191,6 +191,20 @@ grind_food{
 <img src="https://user-images.githubusercontent.com/63898883/226188460-e3093934-8663-4e40-9d66-a8e506620520.png" width="363" height="297">
 
 
+# auto_suck_bgems
+This function is used to auto suck black gems
+
+```lua
+--@function: auto_suck_bgems
+--@param: {second: int, minute: int, hour: int}
+--@return: no return
+
+--@example:
+auto_suck_bgems{
+  second = 30
+}
+```
+
 # show_notification
 This function is used to display adventure notification and you can edit the icon and sound
 
